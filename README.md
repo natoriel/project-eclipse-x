@@ -1,32 +1,42 @@
 <p align="center">
-  <img src="assets/poster.jpg" alt="Pôster oficial de Project Eclipse X" width="480">
+  <img src="assets/wave-header.png" alt="" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/poster.png" alt="Pôster oficial de Project Eclipse X: a protagonista de costas, com a espada erguida, o corvo e a logo do jogo" width="460">
 </p>
 
 <h1 align="center">Project Eclipse X</h1>
 
 <p align="center">
-  Roguelite indie 3D<br>
-  Pré-beta · Em breve · Jogável
+  <strong>Roguelite indie 3D</strong>
 </p>
 
----
+<p align="center">
+  Pré-beta &nbsp;·&nbsp; Em breve &nbsp;·&nbsp; Jogável
+</p>
 
-## Sobre o jogo
+<p align="center">
+  <img src="assets/divider.png" alt="" width="280">
+</p>
 
-**Project Eclipse X** é um roguelite indie 3D feito em **Godot 4** para **Android**, em orientação retrato.
+<p align="center">
+  Feito em <strong>Godot 4</strong> para <strong>Android</strong>, em orientação retrato.
+</p>
 
-O jogo está em **pré-beta**. Em breve, jogável.
+<p align="center">
+  O jogo está em pré-beta.<br>
+  Em breve, jogável.
+</p>
 
-O pôster oficial mostra a protagonista espadachim de costas, o corvo companheiro e a logo **PROJECT ECLIPSE X**.
+<p align="center">
+  <img src="assets/divider.png" alt="" width="280">
+</p>
 
-## Ficha
+<p align="center">
+  <sub>ROGUELITE &nbsp;·&nbsp; INDIE &nbsp;·&nbsp; PRÉ-BETA &nbsp;·&nbsp; EM BREVE &nbsp;·&nbsp; JOGÁVEL</sub>
+</p>
 
-| | |
-| --- | --- |
-| Gênero | Roguelite |
-| Estilo | Indie |
-| Formato | 3D |
-| Motor | Godot 4 |
-| Plataforma | Android (retrato) |
-| Fase | Pré-beta |
-| Situação | Em breve · Jogável |
+<p align="center">
+  <img src="assets/wave-footer.png" alt="" width="100%">
+</p>
